@@ -1,0 +1,59 @@
+# Node
+node_modules/
+
+# Next.js build output
+.next/
+out/
+/dist/
+
+# Production
+build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# Env files
+.env
+.env.*
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Misc
+coverage/
+.cache/
+*.tgz
+
+# Vercel / deployment
+.vercel/
+
+# Yarn v2+/v3+/v4 cache/build artifacts (only ignore cache; if you intentionally commit .yarn keep directories, remove these)
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# Optional: ignore local OS specific files
+*.swp
+
+# lock files are usually committed (do not ignore yarn.lock or package-lock.json)
+
+
